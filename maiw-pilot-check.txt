@@ -1,0 +1,2 @@
+MAIW TestR0 write pilot
+This file contains synthetic test data to verify Git synchronization.
