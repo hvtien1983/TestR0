@@ -2,11 +2,24 @@
 <html lang="vi">
 <head>
   <meta charset="utf-8">
-  <title>MAIW</title>
-  <script src="test.js" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tính tổng hai số | MAIW</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <h1>Xin chào thế giới! Tôi là MAIW.</h1>
-  <button id="first-code" type="button">Dòng code đầu tiên</button>
+  <main class="calculator" aria-labelledby="page-title">
+    <h1 id="page-title">Tính tổng hai số</h1>
+    <form id="sum-form">
+      <label for="first-number">Số thứ nhất</label>
+      <input id="first-number" name="firstNumber" type="number" step="any" required>
+
+      <label for="second-number">Số thứ hai</label>
+      <input id="second-number" name="secondNumber" type="number" step="any" required>
+
+      <button type="submit">Tính tổng</button>
+    </form>
+    <p id="result" role="status" aria-live="polite">Nhập hai số rồi bấm “Tính tổng”.</p>
+  </main>
 </body>
 </html>
